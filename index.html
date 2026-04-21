@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Web Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background">
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+    
+    <div class="glass-container">
+        <div class="timer-card">
+            <h1>Timer</h1>
+            <div class="display">
+                <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span><span class="ms">.00</span>
+            </div>
+            
+            <div class="controls">
+                <button id="startBtn" class="btn start"><i class="fas fa-play"></i> Start</button>
+                <button id="stopBtn" class="btn stop" disabled><i class="fas fa-stop"></i> Stop</button>
+                <button id="resetBtn" class="btn reset"><i class="fas fa-undo"></i> Reset</button>
+                <button id="lapBtn" class="btn lap" disabled><i class="fas fa-flag"></i> Lap</button>
+            </div>
+
+            <div class="laps-container">
+                <ul id="lapsList">
+                    <!-- Laps will be added here -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
